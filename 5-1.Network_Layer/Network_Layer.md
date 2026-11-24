@@ -297,6 +297,14 @@ At the Network Layer, an IP packet contains additional control information in it
 
    They allow devices on the same local link to communicate with each other without manually configured addresses.
 
+3. **All Interfaces (`0.0.0.0`)**
+
+    > **All Interfaces**: Indicates that a service is listening on all available IPv4 network interfaces.
+
+    `0.0.0.0` does not represent one specific interface. Instead, when used as a listening address, it means the service accepts connections through any local IPv4 interface.
+
+
+
 ## 3. Router
 
 ![Router](./img/Router.png)
