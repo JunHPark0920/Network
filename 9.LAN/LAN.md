@@ -88,7 +88,7 @@ Layer 3 switches commonly provide high-speed switching and routing with many Eth
 
 ### Switched Backbone
 
-[Photo]
+![Switched](./img/Switched.png)
 
 A switched backbone primarily operates at OSI Layer 2.
 
@@ -119,6 +119,8 @@ If multiple switches are connected together within the same VLAN, a broadcast ca
 Therefore, a large switched backbone can create a large broadcast domain.
 
 ### Routed Backbone
+
+![Routed](./img/Routed.png)
 
 A routed backbone operates at OSI Layer 3.
 
@@ -219,7 +221,7 @@ To communicate between VLANs, Layer 3 functionality is required.
 
 This process is called **Inter-VLAN Routing**.
 
-[Photo]
+![Com](./img/Com_VLAN.png)
 
 ### Types of VLAN
 
@@ -286,7 +288,7 @@ Conceptually, devices are connected like:
 
 `PC ── ACCESS PORT ── Switch`
 
-Traffic on an access port is normally transmitted without an IEEE 802.1Q VLAN tag.
+Traffic on an access port is normally transmitted without a VLAN tag.
 
 Because the port is already assigned to a specific VLAN, the switch knows which VLAN incoming traffic belongs to.
 
@@ -314,13 +316,11 @@ Trunk Port → Multiple VLANs
 
 When one trunk carries traffic from multiple VLANs, the receiving switch needs to identify which VLAN each frame belongs to.
 
-Therefore, trunk links commonly use **IEEE 802.1Q VLAN tagging**.
+Therefore, trunk links commonly use **VLAN tagging**.
 
 **Example**
 
 ![Tag](./img/Tag.png)
-
-The VLAN tag identifies which VLAN the frame belongs to.
 
 Trunk links are commonly used between switches and can also be used between a switch and a router or another Layer 3 device.
 

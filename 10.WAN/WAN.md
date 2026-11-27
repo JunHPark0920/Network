@@ -107,3 +107,106 @@ Its geographical size can vary depending on the network design.
 A LAN covers a relatively small geographical area such as a home, office, building, or campus area.
 
 A LAN is usually managed by a single person or organisation.
+
+## MPLS (Multi-Protocol Label Switching)
+
+Routers normally make forwarding decisions using Layer 3 information such as destination IP addresses and routing tables.
+
+However, MPLS-enabled routers can also make forwarding decisions using **labels**.
+
+### MPLS Labels
+
+An MPLS-enabled router maintains information in a **label forwarding table**.
+
+Instead of making each forwarding decision only from the destination IP address, the router can use the MPLS label to determine how the packet should be forwarded.
+
+**Example**
+
+When a packet with MPLS label `25` arrives at a router, the router checks the label and compares it with its label forwarding information.
+
+The router then determines the next hop and may replace the existing label with another label before forwarding the packet.
+
+### Layer 2.5
+
+An MPLS header can be considered as sitting between the Layer 3 IP header and the Layer 2 Data-Link header.
+
+Because MPLS operates conceptually between Layers 2 and 3, it is sometimes described as **Layer 2.5**.
+
+## SD-WAN (Software-Defined WAN)
+
+Its full name is **Software-Defined Wide Area Network**.
+
+SD-WAN uses software-based control to manage WAN connectivity and forwarding decisions instead of relying only on individually configured hardware routers.
+
+### Advantage of SD-WAN
+
+- Faster and more flexible path selection
+- Easier redundancy
+- Potentially lower cost
+- More flexible network management
+- Software can continuously monitor available paths
+
+The main concept is that software can monitor network conditions and determine which available path is more appropriate for particular traffic.
+
+**Example**
+
+Suppose `Path A` and `Path B` are both available.
+
+If `Path A` currently provides better network conditions, traffic may be directed through `Path A`.
+
+Later, if `Path B` becomes more suitable because of conditions such as latency, packet loss, or congestion, new traffic can be directed through `Path B`.
+
+Software can continuously monitor network conditions and adjust forwarding decisions according to configured policies.
+
+## Structure of The Internet
+
+### ISP Tiers
+
+![Tier](./img/Tier.png)
+
+ISP tiers are an informal way of describing the relationships between Internet service providers and how they obtain global Internet connectivity.
+
+#### Tier 1 ISP
+
+A Tier 1 ISP operates a large global backbone and can reach the rest of the Internet without purchasing IP transit from another provider.
+
+Tier 1 networks commonly exchange traffic with other major backbone networks through settlement-free peering.
+
+They can provide connectivity to lower-tier ISPs, large organisations, and other customers.
+
+**Example**
+
+- Verizon
+- NTT
+
+#### Tier 2 ISP
+
+A Tier 2 ISP usually obtains some Internet connectivity by purchasing transit from upstream providers while also maintaining peering relationships with other networks.
+
+They may provide connectivity to organisations, end users, or smaller ISPs.
+
+**Example**
+
+- Many national and regional ISPs can operate in this role depending on their transit and peering relationships.
+
+#### Tier 3 ISP
+
+A Tier 3 ISP is typically focused on providing Internet access to end users or local organisations.
+
+These providers generally purchase upstream connectivity from larger providers.
+
+**Example**
+
+- Local and smaller access ISPs
+
+### How about Korea?
+
+Korea has several large domestic network operators, including KT, SK Broadband, and LG U+.
+
+These operators maintain large domestic backbone networks and also have international connectivity.
+
+However, the traditional Tier 1 / Tier 2 / Tier 3 model does not map perfectly onto modern Korean ISPs.
+
+For example, KT operates a global network and provides international IP transit services, but it should not automatically be classified as a traditional global Tier 1 network simply because it has a large backbone.
+
+Large Korean ISPs can provide both backbone connectivity and direct Internet access to end users, so they may perform roles that would traditionally be associated with multiple ISP tiers.
